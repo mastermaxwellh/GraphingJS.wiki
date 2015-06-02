@@ -1,0 +1,1 @@
+Welcome to the GraphingJS wiki! This contains information about the mathematical JavaScript programming library GraphingJS.
