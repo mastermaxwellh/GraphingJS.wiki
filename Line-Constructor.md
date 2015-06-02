@@ -1,0 +1,1 @@
+The Line Constructor is a function which is used to create Line objects in GraphingJS. Line objects have the attributes id, xIntercept, and yIntercept. The xIntercept and yIntercept attributes are actually objects.
